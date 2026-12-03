@@ -30,9 +30,8 @@ I design, optimize, and deploy end-to-end AI solutions and software systems. Wit
 
 ## Connect with Me
 
-[![Website](https://shields.io)](https://lawrence-ip.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+* **Website:** [lawrence-ip.com](https://lawrence-ip.com)
+* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
 
 <p align="center">
-  <img src="https://komarev.com" alt="Profile views" />
 </p>
