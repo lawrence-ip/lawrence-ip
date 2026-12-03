@@ -31,7 +31,7 @@ I design, optimize, and deploy end-to-end AI solutions and software systems. Wit
 ## Connect with Me
 
 * **Website:** [lawrence-ip.com](https://lawrence-ip.com)
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+* **LinkedIn:** [linkedin.com/in/lawrence-ip](https://www.linkedin.com)
 
 <p align="center">
 </p>
